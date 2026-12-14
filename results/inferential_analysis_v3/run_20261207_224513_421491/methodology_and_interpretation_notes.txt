@@ -1,0 +1,59 @@
+CATATAN METODOLOGI ANALISIS V3
+
+Data masukan:
+/home/ries/Dokumen/mini-riset-anova-banknote/results/experiment/experiment_results.csv
+
+Unit analisis:
+- 108 pengukuran metode-normalisasi.
+- 36 cluster partisi independen.
+- 12 cluster pada setiap rasio.
+- Tiga metode normalisasi merupakan pengukuran berpasangan dalam cluster.
+
+Pengujian utama:
+1. Normalisasi: Friedman permutation test dengan permutasi label scaler
+   di dalam setiap cluster.
+2. Rasio: restricted/null-centered cluster bootstrap pada statistik F
+   rerata tiga scaler per cluster. Unit analisis adalah cluster, bukan
+   108 baris. Residual di-resample di dalam kelompok rasio untuk
+   mempertahankan pola dispersi empiris tiap rasio.
+4. Interaksi: restricted/null-centered cluster bootstrap pada pseudo-F
+   multivariat dari dua kontras dalam-cluster: StandardScaler - MinMaxScaler
+   dan RobustScaler - MinMaxScaler.
+5. Sensitivitas: Kruskal-Wallis permutation dan PERMANOVA-like permutation
+   pseudo-F, disertai diagnostik dispersi. Hasil permutasi sensitif terhadap
+   asumsi exchangeability antarrasio.
+6. Interval: percentile cluster bootstrap berstrata rasio yang mengambil
+   ketiga scaler dari cluster yang sama secara bersama-sama.
+7. CR1: analisis sensitivitas. Jika matriks kovarians term singular,
+   skrip tidak memaksakan p-value.
+
+Jumlah permutation: 100000
+Jumlah bootstrap: 20000
+Random seed: 20261208
+Taraf signifikansi: 0.05
+
+Asumsi penting:
+- Permutasi normalisasi mengasumsikan label scaler dapat dipertukarkan
+  di dalam cluster di bawah hipotesis nol.
+- Uji rasio dan interaksi utama memakai restricted/null-centered bootstrap
+  berstrata rasio. Metode ini mempertahankan residual empiris per kelompok,
+  sehingga tidak menyatukan dispersi antarrasio. Validitasnya tetap bergantung
+  pada keterwakilan distribusi cluster oleh 12 cluster per rasio.
+- Uji permutasi Kruskal-Wallis dan pseudo-F disajikan sebagai sensitivitas.
+  Uji tersebut mengasumsikan exchangeability antarrasio dan dapat sensitif
+  terhadap perbedaan dispersi.
+- Hasil permutation test tidak otomatis memiliki interpretasi kausal
+  apabila rasio tidak dialokasikan secara acak.
+
+Keputusan interaksi:
+Tidak ditemukan bukti yang cukup bahwa centroid vektor kontras normalisasi berbeda antarrasio pada taraf 5%.
+
+Diagnostik dispersi:
+Ada indikasi perbedaan dispersi antarrasio; pseudo-F interaksi perlu ditafsirkan hati-hati.
+
+Batasan:
+Accuracy memiliki rentang 0 sampai 1 dan dapat mengalami ceiling effect.
+Bootstrap restricted mempertahankan residual empiris masing-masing rasio,
+tetapi hanya menggunakan 12 cluster per kelompok. Uji permutation yang
+disajikan sebagai sensitivitas tetap memerlukan asumsi exchangeability
+antarrasio dan dapat sensitif terhadap perbedaan dispersi.

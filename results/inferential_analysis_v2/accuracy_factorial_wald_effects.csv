@@ -1,0 +1,4 @@
+metric,effect,wald_statistic,f_statistic,df1,df2_cluster_minus_1,p_value,alpha,significant,status,covariance_type
+accuracy,"C(normalisasi, Sum)",6.706129851193686,3.353064925596843,2,35,0.04652567498842458,0.05,True,ok,CR1_cluster
+accuracy,"C(rasio, Sum)",8.079623617604788,4.039811808802394,2,35,0.02638958263445345,0.05,True,ok,CR1_cluster
+accuracy,"C(normalisasi, Sum):C(rasio, Sum)",,,4,35,,0.05,False,singular_term_covariance,CR1_cluster

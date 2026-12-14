@@ -1,0 +1,4 @@
+family,observed_global_statistic_equals_max_contrast,p_global_equals_extreme_pair_p_maxT,p_global_equals_min_pair_p_maxT,all_CI_decisions_match_p_maxT,n_comparisons,n_bootstrap_valid,n_bootstrap_requested,status,global_holm_three_family_audit_passed,overall_audit_status
+normalisasi,True,True,True,True,3,20000,20000,PASS,True,PASS
+rasio,True,True,True,True,3,20000,20000,PASS,True,PASS
+interaksi,True,True,True,True,6,20000,20000,PASS,True,PASS

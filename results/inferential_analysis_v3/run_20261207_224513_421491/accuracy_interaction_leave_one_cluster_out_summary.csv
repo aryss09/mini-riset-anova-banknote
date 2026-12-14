@@ -1,0 +1,2 @@
+n_clusters,pseudo_f_min,pseudo_f_max,pseudo_r_squared_min,pseudo_r_squared_max,interpretation
+36,0.981804545397132,3.2090102808102494,0.057815089248759916,0.16705755444443912,"Periksa apakah penghapusan satu cluster mengubah besar efek interaksi secara ekstrem. Analisis ini merupakan diagnostik pengaruh, bukan pengujian p-value."

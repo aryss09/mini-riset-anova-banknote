@@ -1,0 +1,1 @@
+Uji lanjut Bonferroni dijalankan hanya untuk efek omnibus yang signifikan setelah koreksi Holm pada tiga pengujian utama. Lihat file CSV untuk hasil.

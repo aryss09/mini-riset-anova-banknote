@@ -1,0 +1,9 @@
+CATATAN INTERPRETASI
+1. Mixed ANOVA memperlakukan normalisasi sebagai faktor within-subject dan rasio sebagai faktor between-subject.
+2. subject_id dibentuk dari rasio dan identitas partisi agar tiga metode normalisasi pada partisi yang sama menjadi pengukuran berulang.
+3. Partisi antar-rasio berasal dari satu dataset yang sama dan dapat memiliki observasi yang tumpang tindih. Karena itu, independensi antarsubjek pada faktor rasio tidak terjamin sepenuhnya.
+4. Hasil ANOVA ini perlu dilaporkan sebagai analisis tambahan untuk memenuhi rancangan UAS, dengan keterbatasan tersebut dinyatakan. Jangan mengklaim bahwa model telah memenuhi asumsi jika hasil diagnostik menunjukkan pelanggaran.
+5. p_GG_corr digunakan untuk efek within dan interaksi jika tersedia; efek between menggunakan p_unc. p_holm_3_omnibus merupakan penyesuaian Holm tambahan atas tiga uji omnibus.
+6. Uji lanjut Bonferroni hanya dijalankan untuk efek omnibus yang signifikan setelah koreksi Holm. Jika tidak ada efek signifikan, file posthoc berisi keterangan bahwa uji lanjut konfirmatori tidak dilakukan.
+7. interaction_plot_accuracy.png menggunakan mean dan standard error per sel. Grafik bersifat deskriptif, bukan uji signifikansi interaksi.
+8. Analisis cluster bootstrap max-T v4.3 tetap dilaporkan terpisah; jangan mencampur nilai p bootstrap dengan statistik F ANOVA.

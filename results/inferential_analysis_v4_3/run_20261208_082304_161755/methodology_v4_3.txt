@@ -1,0 +1,65 @@
+METODOLOGI DAN AUDIT VERSI 4.3
+
+Input:
+/home/ries/Dokumen/mini-riset-anova-banknote/results/experiment/experiment_results.csv
+
+Struktur:
+- 108 baris eksperimen.
+- 36 cluster.
+- 12 cluster per rasio.
+- Tiga scaler berpasangan di dalam setiap cluster.
+
+Bootstrap:
+- Normalisasi: paired cluster bootstrap, terstrata rasio, bobot sama untuk rasio.
+- Rasio: cluster bootstrap terpisah di dalam masing-masing rasio.
+- Interaksi: bootstrap vektor kontras 2 dimensi per cluster di dalam rasio.
+
+Satu distribusi max-Z per keluarga:
+  sd_boot[j] = SD(bootstrap_estimate[:, j])
+  Z_star[b,j] = (bootstrap_estimate[b,j] - estimate[j]) / sd_boot[j]
+  M_star[b] = max_j |Z_star[b,j]|
+  Z_observed[j] = estimate[j] / sd_boot[j]
+
+P-value:
+  p_raw[j] = (1 + count(|Z_star[:,j]| >= |Z_observed[j]|)) / (B+1)
+  p_maxT[j] = (1 + count(M_star >= |Z_observed[j]|)) / (B+1)
+  p_global = (1 + count(M_star >= max_j |Z_observed[j]|)) / (B+1)
+
+Konsistensi yang diaudit:
+  p_global == p_maxT bagi kontras dengan |Z_observed| terbesar
+  p_global == min_j(p_maxT[j])
+
+Interval simultan:
+  estimate[j] +/- critical_maxZ * sd_boot[j]
+Critical value menggunakan order statistic max-Z yang kompatibel dengan
+aturan plus-one p-value dan keputusan p < alpha.
+
+Koreksi:
+- Holm dalam setiap keluarga post-hoc.
+- Single-step max-T dalam setiap keluarga.
+- Holm lintas tiga p-value global keluarga.
+
+Parameter:
+- Bootstrap: 20000
+- Permutasi Friedman sensitivitas: 100000
+- Seed: 20261212
+- Alpha: 0.05
+
+Hasil global:
+- normalisasi: p_global=0.039048; p_Holm=0.0780961
+- rasio: p_global=0.019999; p_Holm=0.059997
+- interaksi: p_global=0.116894; p_Holm=0.116894
+
+Audit:
+- normalisasi: PASS
+- rasio: PASS
+- interaksi: PASS
+
+Batasan interpretasi:
+- Ini adalah uji keluarga kontras berbasis bootstrap, bukan ANOVA klasik.
+- Bootstrap mengasumsikan cluster independen dan representatif dalam strata.
+- Setiap strata rasio hanya memiliki 12 cluster.
+- Dispersi antarrasio berbeda dan accuracy rasio 80:20 mengalami ceiling effect.
+- Post-hoc bersifat eksploratif apabila p-value global setelah Holm lintas
+  tiga keluarga tidak signifikan.
+- Friedman hanya analisis sensitivitas untuk repeated measure normalisasi.

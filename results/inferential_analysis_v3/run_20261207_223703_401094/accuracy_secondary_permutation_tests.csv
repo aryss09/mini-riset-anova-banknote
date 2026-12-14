@@ -1,0 +1,3 @@
+effect,test,statistic,df,p_permutation,status
+ratio_distribution,Kruskal-Wallis permutation,9.902771025765675,2,0.0024998750062496873,ok
+normalization_x_ratio_centroids,Multivariate pseudo-F permutation,1.9099764646931172,"2,33",0.11809409529523524,ok

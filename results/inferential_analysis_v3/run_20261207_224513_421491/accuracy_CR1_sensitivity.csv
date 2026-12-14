@@ -1,0 +1,4 @@
+effect,wald_f,df1,df2_cluster_minus_1,p_value,covariance_rank,required_rank,status
+"C(normalisasi, Sum)",3.353064925596843,2,35,0.04652567498842458,2,2,ok_CR1_sensitivity_only
+"C(rasio, Sum)",4.039811808802394,2,35,0.02638958263445345,2,2,ok_CR1_sensitivity_only
+"C(normalisasi, Sum):C(rasio, Sum)",,4,35,,3,4,rank_deficient_or_invalid_covariance

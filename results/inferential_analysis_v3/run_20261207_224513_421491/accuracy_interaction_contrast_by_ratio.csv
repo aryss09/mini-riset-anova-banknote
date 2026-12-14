@@ -1,0 +1,7 @@
+rasio,contrast,mean_contrast,bootstrap_ci_95_lower,bootstrap_ci_95_upper
+60:40,StandardScaler - MinMaxScaler,0.001973284760170011,0.0,0.004098360655737654
+60:40,RobustScaler - MinMaxScaler,0.0015179113539769324,-0.0006071645415908211,0.003794778384942357
+70:30,StandardScaler - MinMaxScaler,0.0004045307443365694,0.0,0.0010113268608414883
+70:30,RobustScaler - MinMaxScaler,0.0004045307443365694,0.0,0.0010113268608414883
+80:20,StandardScaler - MinMaxScaler,0.0,0.0,0.0
+80:20,RobustScaler - MinMaxScaler,0.0,0.0,0.0

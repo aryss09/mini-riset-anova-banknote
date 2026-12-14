@@ -1,0 +1,5 @@
+comparison,statistic,p_value,decision_0_05
+Rasio: rata-rata Accuracy per partisi,8.777296841856428,0.0008778689897607146,Tidak homogen
+Rasio pada StandardScaler,2.1678832116788347,0.13044166638914542,Tidak ada bukti perbedaan varians
+Rasio pada MinMaxScaler,6.538975076278527,0.004053619898288846,Tidak homogen
+Rasio pada RobustScaler,3.473684210526318,0.04274891745608354,Tidak homogen

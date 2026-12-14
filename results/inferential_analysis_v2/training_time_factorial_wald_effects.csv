@@ -1,0 +1,4 @@
+metric,effect,wald_statistic,f_statistic,df1,df2_cluster_minus_1,p_value,alpha,significant,status,covariance_type
+training_time,"C(normalisasi, Sum)",3.1881615617439873,1.5940807808719937,2,35,0.21748916662803816,0.05,False,ok,CR1_cluster
+training_time,"C(rasio, Sum)",61.70048723203318,30.85024361601659,2,35,1.8888139677643356e-08,0.05,True,ok,CR1_cluster
+training_time,"C(normalisasi, Sum):C(rasio, Sum)",8.407592417526988,2.101898104381747,4,35,0.10144077569328802,0.05,False,ok,CR1_cluster

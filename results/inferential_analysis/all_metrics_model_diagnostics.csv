@@ -1,0 +1,6 @@
+metric,model_used,fallback_reason,n_observations,n_clusters,random_variance,residual_variance
+accuracy,MixedLM,,108,36,2.31928772212165e-06,1.7626688896838827e-06
+precision,MixedLM,,108,36,2.824356371669224e-06,2.15898416753936e-06
+recall,MixedLM,,108,36,1.8786230247037971e-06,1.4276903645167004e-06
+f1_score,MixedLM,,108,36,2.3687633908676142e-06,1.8012692045977949e-06
+training_time,OLS_cluster_robust,MixedLM gagal: Singular matrix,108,36,,

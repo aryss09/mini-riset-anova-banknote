@@ -1,0 +1,4 @@
+family,n_comparisons,n_ci_pvalue_decision_consistent,all_ci_pvalue_decisions_consistent,n_finite_simultaneous_intervals,n_bootstrap_replicates_min,n_bootstrap_replicates_max,interpretation
+interaksi,6,6,True,6,20000,20000,OK: keputusan CI simultan dan p-value max-T konsisten.
+normalisasi,3,3,True,3,20000,20000,OK: keputusan CI simultan dan p-value max-T konsisten.
+rasio,3,3,True,3,20000,20000,OK: keputusan CI simultan dan p-value max-T konsisten.

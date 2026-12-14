@@ -1,0 +1,10 @@
+normalisasi,rasio,n
+StandardScaler,60:40,12
+StandardScaler,70:30,12
+StandardScaler,80:20,12
+MinMaxScaler,60:40,12
+MinMaxScaler,70:30,12
+MinMaxScaler,80:20,12
+RobustScaler,60:40,12
+RobustScaler,70:30,12
+RobustScaler,80:20,12

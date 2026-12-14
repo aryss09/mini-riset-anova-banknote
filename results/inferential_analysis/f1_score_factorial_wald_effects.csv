@@ -1,0 +1,4 @@
+metric,effect,wald_chi2,df,p_value,alpha,significant
+f1_score,"C(normalisasi, Sum)",7.230209643809802,2,0.026914103881724227,0.05,True
+f1_score,"C(rasio, Sum)",12.27097324030152,2,0.0021646715887320943,0.05,True
+f1_score,"C(normalisasi, Sum):C(rasio, Sum)",8.044441281303325,4,0.08996375193441575,0.05,False

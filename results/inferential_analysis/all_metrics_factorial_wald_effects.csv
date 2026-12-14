@@ -1,0 +1,16 @@
+metric,effect,wald_chi2,df,p_value,alpha,significant
+accuracy,"C(normalisasi, Sum)",7.229306415093287,2,0.026926261422530212,0.05,True
+accuracy,"C(rasio, Sum)",12.269966950606268,2,0.002165761006133163,0.05,True
+accuracy,"C(normalisasi, Sum):C(rasio, Sum)",8.048804744521282,4,0.08980668562468347,0.05,False
+precision,"C(normalisasi, Sum)",7.237320805279134,2,0.02681857853714617,0.05,True
+precision,"C(rasio, Sum)",12.281313577575528,2,0.002153508753311219,0.05,True
+precision,"C(normalisasi, Sum):C(rasio, Sum)",8.004443469948006,4,0.09141556000668472,0.05,False
+recall,"C(normalisasi, Sum)",7.228391209322466,2,0.026938585777065514,0.05,True
+recall,"C(rasio, Sum)",12.27043440797908,2,0.002165254864810306,0.05,True
+recall,"C(normalisasi, Sum):C(rasio, Sum)",8.049763814076023,4,0.08977219766450541,0.05,False
+f1_score,"C(normalisasi, Sum)",7.230209643809802,2,0.026914103881724227,0.05,True
+f1_score,"C(rasio, Sum)",12.27097324030152,2,0.0021646715887320943,0.05,True
+f1_score,"C(normalisasi, Sum):C(rasio, Sum)",8.044441281303325,4,0.08996375193441575,0.05,False
+training_time,"C(normalisasi, Sum)",3.1881615617439887,2,0.20309513165463305,0.05,False
+training_time,"C(rasio, Sum)",61.700487232033204,2,3.998613539460235e-14,0.05,True
+training_time,"C(normalisasi, Sum):C(rasio, Sum)",8.407592417526985,4,0.077738254304083,0.05,False

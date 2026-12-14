@@ -1,0 +1,32 @@
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:               response   R-squared:                       0.233
+Model:                            OLS   Adj. R-squared:                  0.171
+Method:                 Least Squares   F-statistic:                     3.187
+Date:                Mon, 07 Dec 2026   Prob (F-statistic):             0.0247
+Time:                        22:22:26   Log-Likelihood:                 506.06
+No. Observations:                 108   AIC:                            -994.1
+Df Residuals:                      99   BIC:                            -970.0
+Df Model:                           8                                         
+Covariance Type:              cluster                                         
+================================================================================================================================
+                                                                   coef    std err          t      P>|t|      [0.025      0.975]
+--------------------------------------------------------------------------------------------------------------------------------
+Intercept                                                        0.9991      0.000   3020.184      0.000       0.998       1.000
+C(normalisasi, Sum)[S.StandardScaler]                            0.0003      0.000      2.569      0.015    7.32e-05       0.001
+C(normalisasi, Sum)[S.MinMaxScaler]                             -0.0005      0.000     -1.880      0.069      -0.001    4.24e-05
+C(rasio, Sum)[S.60:40]                                          -0.0016      0.001     -2.356      0.024      -0.003      -0.000
+C(rasio, Sum)[S.70:30]                                           0.0007      0.000      2.085      0.044    1.85e-05       0.001
+C(normalisasi, Sum)[S.StandardScaler]:C(rasio, Sum)[S.60:40]     0.0005      0.000      2.063      0.047    8.77e-06       0.001
+C(normalisasi, Sum)[S.MinMaxScaler]:C(rasio, Sum)[S.60:40]      -0.0008      0.001     -1.374      0.178      -0.002       0.000
+C(normalisasi, Sum)[S.StandardScaler]:C(rasio, Sum)[S.70:30]    -0.0002      0.000     -1.336      0.190      -0.000       0.000
+C(normalisasi, Sum)[S.MinMaxScaler]:C(rasio, Sum)[S.70:30]       0.0002      0.000      0.743      0.462      -0.000       0.001
+==============================================================================
+Omnibus:                       48.071   Durbin-Watson:                   1.490
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):              124.012
+Skew:                          -1.693   Prob(JB):                     1.18e-27
+Kurtosis:                       7.012   Cond. No.                         3.00
+==============================================================================
+
+Notes:
+[1] Standard Errors are robust to cluster correlation (CRV1)

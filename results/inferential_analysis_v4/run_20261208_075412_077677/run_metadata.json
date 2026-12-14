@@ -1,0 +1,20 @@
+{
+  "script": "06_inferential_analysis_v4.py",
+  "input_file": "/home/ries/Dokumen/mini-riset-anova-banknote/results/experiment/experiment_results.csv",
+  "output_directory": "/home/ries/Dokumen/mini-riset-anova-banknote/results/inferential_analysis_v4/run_20261208_075412_077677",
+  "n_permutations_sensitivity": 100000,
+  "n_bootstraps": 20000,
+  "seed": 20261209,
+  "n_experiments": 108,
+  "n_clusters": 36,
+  "n_cluster_per_ratio": 12,
+  "normalization_posthoc_family_size": 3,
+  "ratio_posthoc_family_size": 3,
+  "interaction_posthoc_family_size": 6,
+  "p_value_method": "null-centered cluster bootstrap max-T",
+  "multiplicity_adjustment": "Holm within each post-hoc family",
+  "simultaneous_ci": "stratified cluster bootstrap max-|t|",
+  "omnibus_posthoc_alignment": true,
+  "dataset_modified": false,
+  "previous_results_modified": false
+}

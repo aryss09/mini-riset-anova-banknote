@@ -1,0 +1,16 @@
+metric,effect,wald_statistic,f_statistic,df1,df2_cluster_minus_1,p_value,alpha,significant,status,covariance_type,p_holm_across_metrics_same_effect
+accuracy,"C(normalisasi, Sum)",6.706129851193686,3.353064925596843,2,35,0.04652567498842458,0.05,True,ok,CR1_cluster,0.2309939049626916
+accuracy,"C(rasio, Sum)",8.079623617604788,4.039811808802394,2,35,0.02638958263445345,0.05,True,ok,CR1_cluster,0.10505749338488392
+accuracy,"C(normalisasi, Sum):C(rasio, Sum)",,,4,35,,0.05,False,singular_term_covariance,CR1_cluster,
+precision,"C(normalisasi, Sum)",6.722936989759264,3.361468494879632,2,35,0.04619878099253832,0.05,True,ok,CR1_cluster,0.2309939049626916
+precision,"C(rasio, Sum)",8.091332871460498,4.045666435730249,2,35,0.02626437334622098,0.05,True,ok,CR1_cluster,0.10505749338488392
+precision,"C(normalisasi, Sum):C(rasio, Sum)",,,4,35,,0.05,False,singular_term_covariance,CR1_cluster,
+recall,"C(normalisasi, Sum)",6.705619597234086,3.352809798617043,2,35,0.04653563744344469,0.05,True,ok,CR1_cluster,0.2309939049626916
+recall,"C(rasio, Sum)",8.079623617592247,4.039811808796124,2,35,0.026389582634587905,0.05,True,ok,CR1_cluster,0.10505749338488392
+recall,"C(normalisasi, Sum):C(rasio, Sum)",,,4,35,,0.05,False,singular_term_covariance,CR1_cluster,
+f1_score,"C(normalisasi, Sum)",6.7078055676516035,3.3539027838258018,2,35,0.046492973314876215,0.05,True,ok,CR1_cluster,0.2309939049626916
+f1_score,"C(rasio, Sum)",8.08073217725686,4.04036608862843,2,35,0.026377701596908318,0.05,True,ok,CR1_cluster,0.10505749338488392
+f1_score,"C(normalisasi, Sum):C(rasio, Sum)",,,4,35,,0.05,False,singular_term_covariance,CR1_cluster,
+training_time,"C(normalisasi, Sum)",3.1881615617439873,1.5940807808719937,2,35,0.21748916662803816,0.05,False,ok,CR1_cluster,0.2309939049626916
+training_time,"C(rasio, Sum)",61.70048723203318,30.85024361601659,2,35,1.8888139677643356e-08,0.05,True,ok,CR1_cluster,9.444069838821678e-08
+training_time,"C(normalisasi, Sum):C(rasio, Sum)",8.407592417526988,2.101898104381747,4,35,0.10144077569328802,0.05,False,ok,CR1_cluster,0.10144077569328802

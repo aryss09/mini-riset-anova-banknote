@@ -1,0 +1,2 @@
+metric,model_used,fallback_reason,n_observations,n_clusters,random_variance,residual_variance
+f1_score,MixedLM,,108,36,2.3687633908676142e-06,1.8012692045977949e-06

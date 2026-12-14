@@ -1,0 +1,7 @@
+metric,factor,scope,fixed_value,comparison,level_1,level_2,estimate_difference_model_scale,standard_error_cluster_robust,t_statistic,df_clusters_minus_1,n_clusters_for_contrast,p_raw,geometric_mean_time_ratio_level1_level2,p_bonferroni_within_family,significant_bonferroni
+accuracy,normalisasi,marginal,all_levels,StandardScaler vs MinMaxScaler,StandardScaler,MinMaxScaler,0.0007926051681685069,0.0003613346514249991,2.1935487367256417,35,36,0.03500030855336048,,0.10500092566008146,False
+accuracy,normalisasi,marginal,all_levels,StandardScaler vs RobustScaler,StandardScaler,RobustScaler,0.00015179113539788743,0.00015322994609811693,0.9906101206920206,35,36,0.3286753807257628,,0.9860261421772885,False
+accuracy,normalisasi,marginal,all_levels,MinMaxScaler vs RobustScaler,MinMaxScaler,RobustScaler,-0.0006408140327706195,0.0004153806456976595,-1.5427151924575822,35,36,0.13189411542102142,,0.39568234626306426,False
+accuracy,rasio,marginal,all_levels,60:40 vs 70:30,60:40,70:30,-0.0020408293592544674,0.0008988372033052769,-2.2705216826248007,35,36,0.02943865277235138,,0.08831595831705413,False
+accuracy,rasio,marginal,all_levels,60:40 vs 80:20,60:40,80:20,-0.0021756729406999797,0.0008941398023083659,-2.4332581270659572,35,36,0.020211237081159985,,0.06063371124347995,False
+accuracy,rasio,marginal,all_levels,70:30 vs 80:20,70:30,80:20,-0.00013484358144551234,9.17732639368049e-05,-1.469312255673566,35,36,0.1506801190248018,,0.4520403570744054,False

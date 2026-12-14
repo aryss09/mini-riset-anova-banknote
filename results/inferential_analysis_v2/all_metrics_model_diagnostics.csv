@@ -1,0 +1,6 @@
+metric,model,response_scale,n_observations,n_clusters,cluster_df_used,covariance_type,use_correction,covariance_valid,r_squared,adjusted_r_squared,warning
+accuracy,OLS_cluster_robust_CR1,original_0_to_1,108,36,35,cluster,True,True,0.23300750210547705,0.17102831035642463,Inferensi menggunakan pendekatan F/t dengan df cluster-1. Bukan CR2/Satterthwaite atau wild cluster bootstrap.
+precision,OLS_cluster_robust_CR1,original_0_to_1,108,36,35,cluster,True,True,0.23298206934488763,0.1710008224232623,Inferensi menggunakan pendekatan F/t dengan df cluster-1. Bukan CR2/Satterthwaite atau wild cluster bootstrap.
+recall,OLS_cluster_robust_CR1,original_0_to_1,108,36,35,cluster,True,True,0.23301366264529044,0.17103496871763713,Inferensi menggunakan pendekatan F/t dengan df cluster-1. Bukan CR2/Satterthwaite atau wild cluster bootstrap.
+f1_score,OLS_cluster_robust_CR1,original_0_to_1,108,36,35,cluster,True,True,0.23300421971303353,0.17102476272014733,Inferensi menggunakan pendekatan F/t dengan df cluster-1. Bukan CR2/Satterthwaite atau wild cluster bootstrap.
+training_time,OLS_cluster_robust_CR1,log,108,36,35,cluster,True,True,0.5603958085355387,0.5248722375081074,Inferensi menggunakan pendekatan F/t dengan df cluster-1. Bukan CR2/Satterthwaite atau wild cluster bootstrap.

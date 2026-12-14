@@ -1,0 +1,4 @@
+metric,effect,wald_chi2,df,p_value,alpha,significant
+recall,"C(normalisasi, Sum)",7.228391209322466,2,0.026938585777065514,0.05,True
+recall,"C(rasio, Sum)",12.27043440797908,2,0.002165254864810306,0.05,True
+recall,"C(normalisasi, Sum):C(rasio, Sum)",8.049763814076023,4,0.08977219766450541,0.05,False

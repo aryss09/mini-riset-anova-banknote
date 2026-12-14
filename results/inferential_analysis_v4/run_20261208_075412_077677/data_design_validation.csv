@@ -1,0 +1,2 @@
+n_experiment_rows,n_clusters,n_ratios,n_normalizations,rows_per_cluster,clusters_per_ratio,all_confusion_matrices_valid,accuracy_matches_confusion_matrix,all_treatment_cells_have_12_repetitions,dataset_modified,previous_results_modified
+108,36,3,3,3,12,True,True,True,False,False

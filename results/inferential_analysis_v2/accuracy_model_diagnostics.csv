@@ -1,0 +1,2 @@
+metric,model,response_scale,n_observations,n_clusters,cluster_df_used,covariance_type,use_correction,covariance_valid,r_squared,adjusted_r_squared,warning
+accuracy,OLS_cluster_robust_CR1,original_0_to_1,108,36,35,cluster,True,True,0.23300750210547705,0.17102831035642463,Inferensi menggunakan pendekatan F/t dengan df cluster-1. Bukan CR2/Satterthwaite atau wild cluster bootstrap.

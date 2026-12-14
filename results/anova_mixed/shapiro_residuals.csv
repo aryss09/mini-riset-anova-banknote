@@ -1,0 +1,3 @@
+residual_type,n,W,p_value,decision_0_05
+Between-subject residual (rata-rata per partisi),36,0.6396146993357725,3.601907418861841e-08,Tidak normal
+Within-subject residual (metode dan interaksi),108,0.7657697276668743,7.799632799521488e-12,Tidak normal

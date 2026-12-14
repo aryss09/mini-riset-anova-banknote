@@ -1,0 +1,4 @@
+effect,global_test,max_abs_t_statistic,p_raw,status,p_holm_three_global_tests,significant_raw,significant_holm,alpha,global_test_and_posthoc_aligned
+normalisasi,Paired cluster bootstrap max-T,2.2143411327122835,0.4034798260086996,ok,0.5788210589470526,False,False,0.05,True
+rasio,Welch cluster bootstrap max-T,2.456322700771011,0.19294035298235088,ok,0.5788210589470526,False,False,0.05,True
+interaksi,Multivariate cluster bootstrap max-T,1.8999233505234052,0.2584870756462177,ok,0.5788210589470526,False,False,0.05,True

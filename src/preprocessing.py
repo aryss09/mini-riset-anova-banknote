@@ -1,0 +1,1 @@
+# Fungsi pembagian data dan normalisasi akan ditempatkan di modul ini.\n

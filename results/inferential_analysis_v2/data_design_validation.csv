@@ -1,0 +1,2 @@
+n_rows,n_treatments,n_clusters,all_clusters_have_3_scalers,all_cells_have_12_repetitions,confusion_matrices_valid,accuracy_matches_confusion_matrix
+108,9,36,True,True,True,True

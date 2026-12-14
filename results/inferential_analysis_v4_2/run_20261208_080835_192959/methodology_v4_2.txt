@@ -1,0 +1,73 @@
+CATATAN METODOLOGI 06_INFERENTIAL_ANALYSIS_V4_2
+
+Input:
+/home/ries/Dokumen/mini-riset-anova-banknote/results/experiment/experiment_results.csv
+
+Struktur data:
+- 108 pengukuran eksperimen.
+- 36 cluster partisi.
+- 12 cluster per rasio.
+- Tiga metode normalisasi berpasangan dalam setiap cluster.
+
+Metode bootstrap:
+- Resampling dilakukan pada tingkat cluster.
+- Normalisasi: resampling cluster berpasangan dalam setiap strata rasio.
+- Rasio: resampling independen dalam kelompok rasio.
+- Interaksi: resampling vektor dua kontras dalam setiap kelompok rasio.
+
+Inferensi max-Z:
+Untuk setiap kontras j:
+  sd_boot[j] = SD(bootstrap_estimate[:,j])
+  Z*_bj = (bootstrap_estimate[b,j] - estimate[j]) / sd_boot[j]
+  M*_b = max_j |Z*_bj|
+
+P-value individual:
+  p_raw[j] = (1 + count(|Z*_j| >= |Z_obs[j]|)) / (B + 1)
+
+P-value max-T:
+  p_maxT[j] = (1 + count(M* >= |Z_obs[j]|)) / (B + 1)
+
+P-value global keluarga:
+  p_global = (1 + count(M* >= max_j |Z_obs[j]|)) / (B + 1)
+
+Interval simultan:
+  estimate[j] +/- q_(1-alpha)(M*) * sd_boot[j]
+
+Dengan demikian, p-value max-T dan CI simultan memakai distribusi max-Z
+yang sama dan skala standardisasi bootstrap yang sama. Keputusan CI
+dibandingkan secara otomatis dengan keputusan p_maxT.
+
+Koreksi:
+- Holm pada p_bootstrap individual dalam setiap keluarga.
+- Single-step max-T pada p_maxT individual.
+- Holm lintas tiga p-value global keluarga.
+
+Jumlah bootstrap: 20000
+Jumlah permutasi sensitivitas Friedman: 100000
+Seed: 20261211
+Alpha: 0.05
+
+Hasil global:
+- normalisasi: p_global=0.039498; p_Holm_global=0.0789961
+- rasio: p_global=0.020149; p_Holm_global=0.060447
+- interaksi: p_global=0.116744; p_Holm_global=0.116744
+
+Audit konsistensi:
+- interaksi: OK: keputusan CI simultan dan p-value max-T konsisten.
+- normalisasi: OK: keputusan CI simultan dan p-value max-T konsisten.
+- rasio: OK: keputusan CI simultan dan p-value max-T konsisten.
+
+Batasan:
+- Bootstrap mengasumsikan cluster independen dan representatif di dalam
+  strata rasio.
+- Hanya terdapat 12 cluster per rasio.
+- Perbedaan dispersi antar rasio dan ceiling effect pada rasio 80:20
+  membatasi interpretasi efek rasio/interaksi.
+- Hasil post-hoc tetap eksploratif jika uji global keluarga tidak
+  signifikan setelah koreksi Holm lintas tiga keluarga.
+- max-Z menggunakan SD bootstrap tetap, bukan studentization per
+  replikasi. Nama metode ini dipertahankan secara eksplisit.
+- Friedman disimpan sebagai sensitivitas, bukan pengganti uji global
+  max-Z yang disejajarkan dengan keluarga post-hoc.
+
+Tidak ada dataset atau hasil versi sebelumnya yang diubah.

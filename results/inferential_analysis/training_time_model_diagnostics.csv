@@ -1,0 +1,2 @@
+metric,model_used,fallback_reason,n_observations,n_clusters,random_variance,residual_variance
+training_time,OLS_cluster_robust,MixedLM gagal: Singular matrix,108,36,,

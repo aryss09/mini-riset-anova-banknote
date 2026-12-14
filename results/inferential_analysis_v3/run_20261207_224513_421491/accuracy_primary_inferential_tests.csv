@@ -1,0 +1,4 @@
+effect,primary_test,statistic,df,p_value,effect_size,effect_size_name,status,unit_of_analysis,secondary_sensitivity_p,p_holm_three_primary_tests,alpha,significant_raw,significant_holm
+Efek utama normalisasi,Friedman permutation within-cluster,7.0,2,0.05427945720542795,0.09722222222222222,Kendall_W,ok,36 paired clusters,,0.16283837161628384,0.05,False,False
+Efek utama rasio,Null-centered stratified cluster bootstrap F,5.623510795031396,"2,33",0.09804509774511275,0.25418708843870974,cluster_mean_R_squared,ok_null_centered_stratified_cluster_bootstrap,36 cluster means,0.0026499735002649973,0.1960901954902255,0.05,False,False
+Interaksi normalisasi x rasio,Null-centered stratified cluster bootstrap multivariate pseudo-F,1.9099764646931172,"2,33",0.1983400829958502,0.10374681729529062,contrast_pseudo_R_squared,ok_null_centered_stratified_cluster_bootstrap,36 paired cluster contrast vectors,0.12028879711202888,0.1983400829958502,0.05,False,False

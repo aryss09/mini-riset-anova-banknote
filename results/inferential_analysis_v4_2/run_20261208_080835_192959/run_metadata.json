@@ -1,0 +1,20 @@
+{
+  "script": "06_inferential_analysis_v4_2.py",
+  "input_file": "/home/ries/Dokumen/mini-riset-anova-banknote/results/experiment/experiment_results.csv",
+  "output_directory": "/home/ries/Dokumen/mini-riset-anova-banknote/results/inferential_analysis_v4_2/run_20261208_080835_192959",
+  "n_experiment_rows": 108,
+  "n_clusters": 36,
+  "clusters_per_ratio": 12,
+  "n_bootstraps": 20000,
+  "n_friedman_permutations": 100000,
+  "seed": 20261211,
+  "alpha": 0.05,
+  "posthoc_families": {
+    "normalisasi": 3,
+    "rasio": 3,
+    "interaksi": 6
+  },
+  "p_and_ci_share_same_maxZ_distribution": true,
+  "dataset_modified": false,
+  "previous_results_modified": false
+}

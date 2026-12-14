@@ -1,0 +1,4 @@
+family,global_test,max_abs_observed_statistic,maxZ_critical_95,p_global_maxT,n_bootstrap_requested,n_bootstrap_valid,bootstrap_valid_fraction,all_comparisons_ci_pvalue_consistent,all_comparisons_have_finite_ci,status,p_holm_three_global_families,significant_raw,significant_holm,alpha
+normalisasi,bootstrap max-standardized-deviation,2.300988480603504,2.140081396697396,0.03949802509874506,20000,20000,1.0,True,True,ok,0.07899605019749012,True,False,0.05
+rasio,bootstrap max-standardized-deviation,2.5900202807929666,2.322253636667101,0.02014899255037248,20000,20000,1.0,True,True,ok,0.060446977651117444,True,False,0.05
+interaksi,bootstrap max-standardized-deviation,1.9849731953847445,2.342014588234025,0.11674416279186041,20000,20000,1.0,True,True,ok,0.11674416279186041,False,False,0.05

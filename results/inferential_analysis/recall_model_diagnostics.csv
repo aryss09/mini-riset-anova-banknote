@@ -1,0 +1,2 @@
+metric,model_used,fallback_reason,n_observations,n_clusters,random_variance,residual_variance
+recall,MixedLM,,108,36,1.8786230247037971e-06,1.4276903645167004e-06

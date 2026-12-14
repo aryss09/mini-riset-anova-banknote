@@ -1,0 +1,1 @@
+# Fungsi utilitas umum proyek akan ditempatkan di modul ini.\n

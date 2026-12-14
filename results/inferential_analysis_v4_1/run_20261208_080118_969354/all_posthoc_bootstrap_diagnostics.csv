@@ -1,0 +1,4 @@
+family,null_centering,n_ratio_strata,clusters_per_ratio,n_bootstrap,global_maxT_p,global_valid_bootstrap,ci_valid_bootstrap,ci_valid_fraction,ci_status,number_of_contrasts
+normalisasi,shift marginal scaler means to common mean,3.0,"[12, 12, 12]",20000,0.4038298085095745,20000,20000,1.0,ok,
+rasio,center each ratio group at its own mean,,"[12, 12, 12]",20000,0.19809009549522524,20000,20000,1.0,ok,
+interaksi,center two-dimensional contrast vector within each ratio,,"[12, 12, 12]",20000,0.2585870706464677,20000,20000,1.0,ok,6.0

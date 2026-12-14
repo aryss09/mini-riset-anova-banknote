@@ -1,0 +1,63 @@
+CATATAN METODOLOGI VERSI 4
+
+Data:
+/home/ries/Dokumen/mini-riset-anova-banknote/results/experiment/experiment_results.csv
+
+Struktur:
+- 108 pengukuran eksperimen.
+- 36 cluster partisi.
+- 12 cluster dalam setiap rasio.
+- Tiga scaler diukur pada partisi yang sama.
+- Unit bootstrap adalah cluster. Tiga nilai scaler tidak dipisah.
+
+Pengujian global primer dan post-hoc yang selaras:
+- Normalisasi: joint max-|t| bootstrap untuk tiga paired marginal contrasts.
+  Null bootstrap menyamakan rerata marginal scaler dan mempertahankan
+  pola kontras spesifik rasio.
+- Rasio: joint max-|t| Welch bootstrap untuk tiga perbandingan rerata
+  cluster antarrasio. Null bootstrap men-center setiap kelompok pada
+  rerata kelompoknya.
+- Interaksi: joint max-|t| bootstrap untuk enam difference-in-differences
+  pada dua kontras normalisasi. Null bootstrap men-center vektor kontras
+  di dalam setiap rasio.
+
+Pengujian post-hoc:
+- Normalisasi: paired cluster differences, stratified by ratio.
+- Rasio: Welch studentized null-centered bootstrap pada cluster means.
+- Interaksi: enam pairwise differences-in-differences pada dua kontras
+  normalisasi.
+- P-value setiap keluarga dikoreksi menggunakan Holm.
+- P-value single-step max-T juga disediakan untuk setiap perbandingan.
+- Interval kepercayaan simultan 95% menggunakan bootstrap max-|t|.
+- Keluarga normalisasi memiliki 3 perbandingan.
+- Keluarga rasio memiliki 3 perbandingan.
+- Keluarga interaksi memiliki 6 perbandingan.
+
+Parameter:
+- Permutasi global: 100000
+- Bootstrap global dan post-hoc: 20000
+- Seed: 20261209
+- Alpha: 0.05
+
+Hasil uji global:
+- normalisasi: p raw=0.40348, p Holm=0.578821
+- rasio: p raw=0.19294, p Holm=0.578821
+- interaksi: p raw=0.258487, p Holm=0.578821
+
+Penting:
+1. Post-hoc tidak menjadi bukti konfirmatori apabila uji global faktor
+   yang bersangkutan tidak signifikan setelah koreksi Holm.
+2. P-value bootstrap adalah inferensi berbasis resampling cluster,
+   bukan p-value parametrik ANOVA.
+3. CI simultan max-|t| mengendalikan cakupan bersama dalam satu keluarga
+   perbandingan, bukan lintas semua keluarga sekaligus.
+4. Friedman dan null-centered F/pseudo-F versi 3 hanya disimpan sebagai
+   analisis sensitivitas pada file terpisah.
+5. Bootstrap antarrasio mengandalkan cluster yang independen di dalam
+   setiap kelompok dan sampel cluster yang representatif.
+6. Dispersi yang berbeda serta accuracy sempurna pada rasio 80:20 tetap
+   membatasi interpretasi, khususnya untuk rasio dan interaksi.
+7. Jika satu kelompok memiliki seluruh nilai yang identik, bootstrap
+   tidak dapat menciptakan variasi yang tidak ada pada sampel asal.
+
+File ini tidak mengubah dataset maupun hasil versi sebelumnya.

@@ -1,0 +1,2 @@
+family,null_centering,n_ratio_strata,clusters_per_ratio,n_bootstrap,global_maxT_p,global_valid_bootstrap,ci_valid_bootstrap,ci_valid_fraction,ci_status
+normalisasi,shift marginal scaler means to common mean,3,"[12, 12, 12]",20000,0.4038298085095745,20000,20000,1.0,ok

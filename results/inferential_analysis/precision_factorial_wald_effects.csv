@@ -1,0 +1,4 @@
+metric,effect,wald_chi2,df,p_value,alpha,significant
+precision,"C(normalisasi, Sum)",7.237320805279134,2,0.02681857853714617,0.05,True
+precision,"C(rasio, Sum)",12.281313577575528,2,0.002153508753311219,0.05,True
+precision,"C(normalisasi, Sum):C(rasio, Sum)",8.004443469948006,4,0.09141556000668472,0.05,False

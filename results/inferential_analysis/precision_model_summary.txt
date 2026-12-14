@@ -1,0 +1,22 @@
+                                  Mixed Linear Model Regression Results
+=========================================================================================================
+Model:                             MixedLM                  Dependent Variable:                  response
+No. Observations:                  108                      Method:                              ML      
+No. Groups:                        36                       Scale:                               0.0000  
+Min. group size:                   3                        Log-Likelihood:                      522.5355
+Max. group size:                   3                        Converged:                           Yes     
+Mean group size:                   3.0                                                                   
+---------------------------------------------------------------------------------------------------------
+                                                             Coef.  Std.Err.    z     P>|z| [0.025 0.975]
+---------------------------------------------------------------------------------------------------------
+Intercept                                                     0.999    0.000 3184.441 0.000  0.999  1.000
+C(normalisasi, Sum)[S.StandardScaler]                         0.000    0.000    1.745 0.081 -0.000  0.001
+C(normalisasi, Sum)[S.MinMaxScaler]                          -0.001    0.000   -2.646 0.008 -0.001 -0.000
+C(rasio, Sum)[S.60:40]                                       -0.002    0.000   -3.499 0.000 -0.002 -0.001
+C(rasio, Sum)[S.70:30]                                        0.001    0.000    1.579 0.114 -0.000  0.002
+C(normalisasi, Sum)[S.StandardScaler]:C(rasio, Sum)[S.60:40]  0.001    0.000    1.934 0.053 -0.000  0.001
+C(normalisasi, Sum)[S.MinMaxScaler]:C(rasio, Sum)[S.60:40]   -0.001    0.000   -2.674 0.007 -0.001 -0.000
+C(normalisasi, Sum)[S.StandardScaler]:C(rasio, Sum)[S.70:30] -0.000    0.000   -0.700 0.484 -0.001  0.000
+C(normalisasi, Sum)[S.MinMaxScaler]:C(rasio, Sum)[S.70:30]    0.000    0.000    0.803 0.422 -0.000  0.001
+Group Var                                                     0.000    0.001                             
+=========================================================================================================

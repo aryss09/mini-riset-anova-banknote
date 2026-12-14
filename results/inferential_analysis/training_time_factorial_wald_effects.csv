@@ -1,0 +1,4 @@
+metric,effect,wald_chi2,df,p_value,alpha,significant
+training_time,"C(normalisasi, Sum)",3.1881615617439887,2,0.20309513165463305,0.05,False
+training_time,"C(rasio, Sum)",61.700487232033204,2,3.998613539460235e-14,0.05,True
+training_time,"C(normalisasi, Sum):C(rasio, Sum)",8.407592417526985,4,0.077738254304083,0.05,False

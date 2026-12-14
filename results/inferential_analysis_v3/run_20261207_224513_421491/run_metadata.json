@@ -1,0 +1,25 @@
+{
+  "script": "06_inferential_analysis_v3.py",
+  "input_file": "/home/ries/Dokumen/mini-riset-anova-banknote/results/experiment/experiment_results.csv",
+  "run_directory": "/home/ries/Dokumen/mini-riset-anova-banknote/results/inferential_analysis_v3/run_20261207_224513_421491",
+  "n_permutations": 100000,
+  "n_bootstraps": 20000,
+  "random_seed": 20261208,
+  "n_observations": 108,
+  "n_clusters": 36,
+  "ratios": [
+    "60:40",
+    "70:30",
+    "80:20"
+  ],
+  "normalizations": [
+    "StandardScaler",
+    "MinMaxScaler",
+    "RobustScaler"
+  ],
+  "primary_metric": "accuracy",
+  "primary_ratio_interaction_inference": "null_centered_stratified_cluster_bootstrap",
+  "secondary_inference": "permutation_rank_and_pseudo_F_sensitivity",
+  "previous_outputs_modified": false,
+  "dataset_modified": false
+}

@@ -1,0 +1,38 @@
+{
+  "status": "RECONSTRUCTION_AND_OVERLAP_AUDIT_COMPLETED",
+  "dataset_path": "/home/ries/Dokumen/mini-riset-anova-banknote/dataset/raw/banknote_authentication.csv",
+  "dataset_sha256": "6da87da586c6089307c59824a5127df375fe14301ac628acc5d7b3b4a32db9a5",
+  "experiment_results_path": "/home/ries/Dokumen/mini-riset-anova-banknote/results/experiment/experiment_results.csv",
+  "experiment_results_sha256": "70dbbfd6fc35eb0120652c1c50912310a0566749614d7687fa19d0612d848d99",
+  "n_dataset_rows": 1372,
+  "n_unique_duplicate_groups_features_and_label": 1348,
+  "n_partitions": 36,
+  "n_pairwise_comparisons": 630,
+  "features": [
+    "variance",
+    "skewness",
+    "curtosis",
+    "entropy"
+  ],
+  "target": "class",
+  "n_split_candidates": 1000,
+  "random_state_base": 1000,
+  "n_repetitions_per_ratio": 12,
+  "scikit_learn_version": "1.9.1",
+  "selection_algorithm": {
+    "splitter": "GroupShuffleSplit",
+    "candidate_count": 1000,
+    "valid_class_rule": "both train and test must contain all unique target classes",
+    "duplicate_signature_rule": "reject test duplicate-group signature already selected within the same ratio",
+    "score": "size_error + 2*train_class_error + 2*test_class_error",
+    "tie_break": "first candidate attaining minimum score (strict less-than update)"
+  },
+  "outputs": [
+    "partition_membership.csv",
+    "partition_selection_diagnostics.csv",
+    "pairwise_partition_overlap.csv",
+    "overlap_summary_by_ratio_pair.csv",
+    "reconstruction_validation.csv"
+  ],
+  "interpretation_warning": "Observed overlap is descriptive. It does not alone prove or disprove independence. Partitions reuse the same fixed dataset; selected splits are best-of-candidates and are conditioned on avoiding duplicate test-group signatures within each ratio. Do not interpret 36 partitions as 36 independently sampled datasets."
+}

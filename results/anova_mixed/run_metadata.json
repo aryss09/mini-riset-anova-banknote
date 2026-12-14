@@ -1,0 +1,33 @@
+{
+  "input_file": "results/experiment/experiment_results.csv",
+  "rows": 108,
+  "partitions": 36,
+  "normalization_levels": [
+    "StandardScaler",
+    "MinMaxScaler",
+    "RobustScaler"
+  ],
+  "ratio_levels": [
+    "60:40",
+    "70:30",
+    "80:20"
+  ],
+  "replicates_per_cell": 12,
+  "partition_column_used": "partition_id",
+  "normalization_column_used": "normalisasi",
+  "ratio_column_used": "rasio",
+  "accuracy_column_used": "accuracy",
+  "python_version": "3.12.3",
+  "pandas_version": "3.1.2",
+  "numpy_version": "2.5.5",
+  "scipy_version": "1.18.1",
+  "pingouin_version": "0.7.0",
+  "primary_response": "accuracy",
+  "within_factor": "normalisasi",
+  "between_factor": "rasio",
+  "subject_identifier": "subject_id = rasio + partition identifier",
+  "effect_sizes": [
+    "eta_squared (n2)",
+    "partial_eta_squared (np2)"
+  ]
+}

@@ -1,0 +1,4 @@
+Contrast,A,B,Paired,Parametric,T,dof,alternative,p_unc,p_corr,p_adjust,BF10,hedges,followup_scope
+rasio,60:40,70:30,False,True,-2.2920436963046935,22.0,two-sided,0.03183943386938018,0.09551830160814054,bonf,2.249,-0.9034566130750419,Efek utama rasio (rata-rata tiga metode per partisi)
+rasio,60:40,80:20,False,True,-2.456322700771011,22.0,two-sided,0.022398540055482374,0.06719562016644712,bonf,2.876,-0.9682105936443324,Efek utama rasio (rata-rata tiga metode per partisi)
+rasio,70:30,80:20,False,True,-1.483239697420761,22.0,two-sided,0.15219615864001484,0.45658847592004453,bonf,0.817,-0.5846497235505023,Efek utama rasio (rata-rata tiga metode per partisi)

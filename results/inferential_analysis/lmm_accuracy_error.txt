@@ -1,0 +1,1 @@
+'PandasData' object has no attribute 'design_info'

@@ -1,0 +1,19 @@
+metric,factor,scope,fixed_value,comparison,level_1,level_2,estimate_difference_model_scale,standard_error_cluster_robust,t_statistic,df_clusters_minus_1,n_clusters_for_contrast,p_raw,geometric_mean_time_ratio_level1_level2,p_bonferroni_within_family,significant_bonferroni
+recall,normalisasi,simple_effect,60:40,StandardScaler vs MinMaxScaler,StandardScaler,MinMaxScaler,0.0017759562841522924,0.0009436119456366794,1.8820832995644292,11,12,0.08653193593006592,,0.25959580779019775,False
+recall,normalisasi,simple_effect,60:40,StandardScaler vs RobustScaler,StandardScaler,RobustScaler,0.00040983606557357284,0.000413720854464909,0.9906101206902886,11,12,0.3431663278083722,,1.0,False
+recall,normalisasi,simple_effect,60:40,MinMaxScaler vs RobustScaler,MinMaxScaler,RobustScaler,-0.0013661202185787195,0.0010938124515160793,-1.2489528864708095,11,12,0.23760753865080872,,0.7128226159524261,False
+recall,normalisasi,simple_effect,70:30,StandardScaler vs MinMaxScaler,StandardScaler,MinMaxScaler,0.00036390101892248145,0.0002476675856460436,1.4693122556722213,11,12,0.16975915326106597,,0.33951830652213194,False
+recall,normalisasi,simple_effect,70:30,StandardScaler vs RobustScaler,StandardScaler,RobustScaler,2.185751579730777e-16,,,11,12,,,,False
+recall,normalisasi,simple_effect,70:30,MinMaxScaler vs RobustScaler,MinMaxScaler,RobustScaler,-0.00036390101892226287,0.0002476675856460436,-1.469312255671339,11,12,0.16975915326130095,,0.3395183065226019,False
+recall,normalisasi,simple_effect,80:20,StandardScaler vs MinMaxScaler,StandardScaler,MinMaxScaler,-2.42861286636753e-17,,,11,12,,,,False
+recall,normalisasi,simple_effect,80:20,StandardScaler vs RobustScaler,StandardScaler,RobustScaler,5.238864897449957e-16,8.911191772433732e-12,5.8789722309153864e-05,11,12,0.9999541452209872,,0.9999541452209872,False
+recall,normalisasi,simple_effect,80:20,MinMaxScaler vs RobustScaler,MinMaxScaler,RobustScaler,5.48172618408671e-16,,,11,12,,,,False
+recall,rasio,simple_effect,StandardScaler,60:40 vs 70:30,60:40,70:30,-0.0012295081967211956,0.0008429672972992368,-1.4585479183598085,35,36,0.15360594219503884,,0.3072118843900777,False
+recall,rasio,simple_effect,StandardScaler,60:40 vs 80:20,60:40,80:20,-0.0012295081967211158,0.0008429672972992387,-1.4585479183597103,35,36,0.15360594219506576,,0.30721188439013153,False
+recall,rasio,simple_effect,StandardScaler,70:30 vs 80:20,70:30,80:20,7.979727989493313e-17,,,35,36,,,,False
+recall,rasio,simple_effect,MinMaxScaler,60:40 vs 70:30,60:40,70:30,-0.0026415634619510065,0.001121501186834573,-2.355381780207291,35,36,0.024237477193710746,,0.07271243158113223,False
+recall,rasio,simple_effect,MinMaxScaler,60:40 vs 80:20,60:40,80:20,-0.0030054644808734324,0.001093812451516082,-2.7476963502360023,35,36,0.00942160510334098,,0.028264815310022937,True
+recall,rasio,simple_effect,MinMaxScaler,70:30 vs 80:20,70:30,80:20,-0.00036390101892242593,0.0002476675856460439,-1.4693122556719957,35,36,0.15068011902522535,,0.452040357075676,False
+recall,rasio,simple_effect,RobustScaler,60:40 vs 70:30,60:40,70:30,-0.0016393442622945498,0.0008879167259567652,-1.8462815423688432,35,36,0.07332220213331217,,0.14664440426662434,False
+recall,rasio,simple_effect,RobustScaler,60:40 vs 80:20,60:40,80:20,-0.0016393442622941647,0.0008879167259567685,-1.8462815423684025,35,36,0.07332220213337767,,0.14664440426675535,False
+recall,rasio,simple_effect,RobustScaler,70:30 vs 80:20,70:30,80:20,3.8510861166685117e-16,,,35,36,,,,False

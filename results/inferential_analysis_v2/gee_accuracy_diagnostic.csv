@@ -1,0 +1,2 @@
+model,status,numerically_valid,valid_for_inference,params_finite,covariance_valid,standard_errors_valid,pvalues_finite,message
+GEE grouped-binomial,unstable,False,False,True,False,False,False,"GEE tidak lolos pemeriksaan: satu atau lebih koefisien, kovarians, standard error, atau p-value tidak valid. Hasil GEE tidak digunakan untuk inferensi."

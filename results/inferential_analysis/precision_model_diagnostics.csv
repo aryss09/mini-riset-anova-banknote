@@ -1,0 +1,2 @@
+metric,model_used,fallback_reason,n_observations,n_clusters,random_variance,residual_variance
+precision,MixedLM,,108,36,2.824356371669224e-06,2.15898416753936e-06

@@ -1,0 +1,2 @@
+dispersion_rank_statistic,df,p_permutation,mean_distance_60_40,mean_distance_70_30,mean_distance_80_20,interpretation,status
+30.143324577169462,2,9.99990000099999e-06,0.004439363413626165,0.0009534881083960992,0.0,Ada indikasi perbedaan dispersi antarrasio; pseudo-F interaksi perlu ditafsirkan hati-hati.,ok

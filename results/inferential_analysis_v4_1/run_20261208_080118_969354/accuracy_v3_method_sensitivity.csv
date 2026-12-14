@@ -1,0 +1,4 @@
+effect,test,statistic,p_value,status
+normalisasi,Friedman permutation (v3 sensitivity),7.0,0.053109468905310944,ok
+rasio,Null-centered F bootstrap (v3 sensitivity),5.623510795031396,0.09299535023248838,ok
+interaksi,Null-centered pseudo-F bootstrap (v3 sensitivity),1.9099764646931172,0.19494025298735063,ok

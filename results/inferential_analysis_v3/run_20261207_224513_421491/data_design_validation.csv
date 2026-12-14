@@ -1,0 +1,2 @@
+n_observations,n_clusters,n_ratios,n_normalizations,all_clusters_have_3_scalers,all_clusters_have_one_ratio,n_test_consistent_within_cluster,confusion_matrix_total_valid,accuracy_matches_confusion_matrix,all_treatment_cells_have_12_repetitions,source_file,source_modified_time
+108,36,3,3,True,True,True,True,True,True,/home/ries/Dokumen/mini-riset-anova-banknote/results/experiment/experiment_results.csv,2026-12-07T20:50:40
